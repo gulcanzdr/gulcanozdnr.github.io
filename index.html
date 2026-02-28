@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuaför Adınız</title>
+  <style>
+    /* CSS kodları */
+    * { margin:0; padding:0; box-sizing:border-box; font-family:sans-serif; }
+    body { 
+      color: #333; 
+      background-color: #fff; /* Sade beyaz arka plan */
+      line-height: 1.6;
+    }
+    header {
+      background: #ff9a9e;
+      padding: 20px;
+      text-align: center;
+    }
+    header nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    header nav ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    section { padding:40px 20px; text-align:center; }
+    .service-card {
+      border:1px solid #ccc;
+      padding:10px;
+      margin:10px auto;
+      max-width:300px;
+      border-radius:10px;
+      background: #f5f5f5;
+    }
+    .btn {
+      display:inline-block;
+      padding:10px 20px;
+      background:#ff6f91;
+      color:white;
+      border-radius:5px;
+      text-decoration:none;
+      margin-top:10px;
+    }
+    footer {
+      background: #ff9a9e;
+      padding:10px;
+      text-align:center;
+    }
+    @media (max-width:768px){
+      header nav ul { flex-direction: column; gap:10px; }
+      .service-card { max-width:90%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Kuaför Adınız</h1>
+    <nav>
+      <ul>
+        <li><a href="#home">Ana Sayfa</a></li>
+        <li><a href="#services">Hizmetler</a></li>
+        <li><a href="#about">Hakkımızda</a></li>
+        <li><a href="#contact">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Hoşgeldiniz!</h2>
+    <p>Profesyonel saç tasarımları ve bakımı.</p>
+    <a href="https://wa.me/905XXXXXXXXX" class="btn">Randevu Al</a>
+  </section>
+
+  <section id="services">
+    <h2>Hizmetlerimiz</h2>
+    <div class="service-card">
+      <h3>Saç Kesim</h3>
+      <p>Profesyonel ve modern saç kesimi.</p>
+    </div>
+    <div class="service-card">
+      <h3>Saç Boya</h3>
+      <p>Doğal renkler ve trend tonlar.</p>
+    </div>
+    <div class="service-card">
+      <h3>Bakım</h3>
+      <p>Saç bakım ve onarım hizmetleri.</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>Hakkımızda</h2>
+    <p>Kuaför salonumuz 10 yılı aşkın deneyimle hizmet vermektedir.</p>
+  </section>
+
+  <section id="contact">
+    <h2>İletişim</h2>
+    <p>Telefon: 0XXXXXXXXXX</p>
+    <p>Adres: Örnek Mah. İstanbul</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Kuaför Adınız</p>
+  </footer>
+
+  <script>
+    console.log("Site yüklendi!");
+  </script>
+</body>
+</html>
